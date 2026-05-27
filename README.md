@@ -89,5 +89,6 @@ When new records are added to the source dataset and the report is refreshed, Po
 
 This project demonstrates the use of Power BI for healthcare analytics, automated data cleaning, 
 and interactive reporting to generate meaningful insights from patient health data.
-<img width="1920" height="1080" alt="Screenshot (23)" src="https://github.com/user-attachments/assets/e2328aca-83e7-42f0-a177-1cc57e30a817" />
+<img width="1437" height="794" alt="Screenshot 2026-05-27 215717" src="https://github.com/user-attachments/assets/78fafe3d-93a7-426b-bb1a-8d3854ae3ffd" />
+
 
