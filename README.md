@@ -45,9 +45,8 @@ The following preprocessing steps were performed using Power Query:
 ## Dashboard Features
 
 ### KPI Cards
-- Total Patients
 - Average Age
-- Death Cases
+- Death Percentage
 - Survival Rate
 
 ### Visualizations
